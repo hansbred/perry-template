@@ -1,0 +1,130 @@
+/* @theme creative */
+/* Example theme — customize or replace with your own */
+
+/*
+ * Creative / AI / General palette
+ * Primary: #6E5494 (Purple)
+ * Secondary: #24292F (Dark)
+ * Bright: #A371F7 (Light Purple)
+ * Warm: #FFC000 (Gold/Amber)
+ */
+
+@import 'default';
+
+:root {
+  --primary-purple: #6E5494;
+  --dark: #24292F;
+  --light-purple: #A371F7;
+  --accent-blue: #0969DA;
+  --gold: #FFC000;
+  --bg-light: #F6F8FA;
+  --border: #D0D7DE;
+}
+
+section {
+  font-family: 'Segoe UI', 'Segoe Sans Display', system-ui, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--dark);
+  padding: 40px 60px;
+}
+
+section.lead {
+  background: linear-gradient(135deg, #1c1130 0%, var(--primary-purple) 100%);
+  color: #fff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+section.lead h1 {
+  color: var(--gold);
+  font-size: 2.4em;
+  font-weight: 600;
+}
+
+section.lead h2 {
+  color: var(--light-purple);
+  font-size: 1.1em;
+  font-weight: 300;
+}
+
+section.divider {
+  background: var(--dark);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+section.divider h1 {
+  color: var(--gold);
+  font-size: 2.2em;
+  border: none;
+}
+
+section.invert {
+  background: var(--dark);
+  color: #e0e0e0;
+}
+
+section.invert h1, section.invert h2, section.invert h3 {
+  color: var(--light-purple);
+}
+
+h1 {
+  color: var(--primary-purple);
+  font-weight: 600;
+  font-size: 1.8em;
+  border-bottom: 3px solid var(--primary-purple);
+  padding-bottom: 0.15em;
+}
+
+h2 { color: var(--dark); font-weight: 600; font-size: 1.3em; }
+h3 { color: var(--primary-purple); font-weight: 600; font-size: 1.1em; }
+
+section:not(.lead):not(.divider)::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary-purple), var(--light-purple));
+}
+
+a { color: var(--accent-blue); text-decoration: none; }
+
+pre {
+  background: #fff;
+  border-left: 4px solid var(--primary-purple);
+  border-radius: 4px;
+  font-size: 0.75em;
+}
+
+code {
+  font-family: 'Consolas', 'Cascadia Code', monospace;
+  background: #f0ecf5;
+  padding: 0.1em 0.3em;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+
+pre code { background: transparent; padding: 0; }
+
+table { border-collapse: collapse; font-size: 0.85em; width: 100%; }
+th { background: var(--dark); color: #fff; padding: 8px 12px; text-align: left; }
+td { padding: 6px 12px; border-bottom: 1px solid var(--border); }
+tr:nth-child(even) td { background: #fff; }
+
+blockquote {
+  border-left: 4px solid var(--gold);
+  background: rgba(255, 192, 0, 0.08);
+  padding: 12px 20px;
+  margin: 0.5em 0;
+  border-radius: 0 4px 4px 0;
+  color: var(--dark);
+}
+
+strong { color: var(--primary-purple); }
+ul, ol { line-height: 1.6; }
+li { margin-bottom: 0.3em; }

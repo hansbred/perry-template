@@ -1,0 +1,13 @@
+# MARP Configuration
+#
+# Usage:
+#   marp --config .github/skills/marp/.marprc.yml deck.md
+#
+# Or from the marp skill directory:
+#   marp deck.md
+#
+# Themes are loaded from the themes/ directory relative to this config.
+
+theme: fabric
+html: true
+allowLocalFiles: true

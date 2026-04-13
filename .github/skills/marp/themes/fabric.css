@@ -1,0 +1,231 @@
+/* @theme fabric */
+/* Example theme — customize or replace with your own */
+
+/*
+ * Fabric / Capacity Mechanics palette
+ * Primary: #008575 (Fabric Teal)
+ * Secondary: #243A5E (Dark Navy)
+ * Bright: #30E5D0 (Cyan Teal)
+ * Deep: #001B2E (Deep Navy)
+ */
+
+@import 'default';
+
+:root {
+  --fabric-teal: #008575;
+  --dark-navy: #243A5E;
+  --cyan-teal: #30E5D0;
+  --deep-navy: #001B2E;
+  --forest-teal: #274B47;
+  --slate-gray: #44546A;
+  --medium-blue: #4472C4;
+  --silver: #E6E6E6;
+  --bg-warm: #FFFDF9;
+  --bg-offwhite: #F9F9F9;
+  --ms-blue: #0078D4;
+  --warning-red: #EE0000;
+  --success-green: #107C10;
+}
+
+section {
+  font-family: 'Segoe UI', 'Segoe Sans Display', system-ui, sans-serif;
+  background-color: var(--bg-warm);
+  color: #333;
+  padding: 40px 60px;
+}
+
+/* Title slides */
+section.lead {
+  background: linear-gradient(135deg, var(--deep-navy) 0%, var(--dark-navy) 100%);
+  color: #fff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+section.lead h1 {
+  color: var(--cyan-teal);
+  font-size: 2.4em;
+  font-weight: 600;
+  margin-bottom: 0.2em;
+}
+
+section.lead h2 {
+  color: #ccc;
+  font-size: 1.1em;
+  font-weight: 300;
+}
+
+section.lead p {
+  color: #aaa;
+  font-size: 0.85em;
+}
+
+/* Section dividers */
+section.divider {
+  background: var(--dark-navy);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+section.divider h1 {
+  color: var(--cyan-teal);
+  font-size: 2.2em;
+  font-weight: 600;
+}
+
+/* Inverted (dark) slides */
+section.invert {
+  background: var(--deep-navy);
+  color: #e0e0e0;
+}
+
+section.invert h1,
+section.invert h2,
+section.invert h3 {
+  color: var(--cyan-teal);
+}
+
+/* Standard headings */
+h1 {
+  color: var(--fabric-teal);
+  font-weight: 600;
+  font-size: 1.8em;
+  border-bottom: 3px solid var(--fabric-teal);
+  padding-bottom: 0.15em;
+}
+
+h2 {
+  color: var(--dark-navy);
+  font-weight: 600;
+  font-size: 1.3em;
+}
+
+h3 {
+  color: var(--forest-teal);
+  font-weight: 600;
+  font-size: 1.1em;
+}
+
+/* Accent bar at top of content slides */
+section::after {
+  font-size: 0.65em;
+  color: var(--slate-gray);
+}
+
+section:not(.lead):not(.divider)::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--fabric-teal), var(--cyan-teal));
+}
+
+/* Links */
+a {
+  color: var(--ms-blue);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Code blocks */
+pre {
+  background: var(--bg-offwhite);
+  border-left: 4px solid var(--fabric-teal);
+  border-radius: 4px;
+  font-size: 0.75em;
+}
+
+code {
+  font-family: 'Consolas', 'Cascadia Code', monospace;
+  background: #f0f0f0;
+  padding: 0.1em 0.3em;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+
+pre code {
+  background: transparent;
+  padding: 0;
+}
+
+/* Tables */
+table {
+  border-collapse: collapse;
+  font-size: 0.85em;
+  width: 100%;
+}
+
+th {
+  background: var(--dark-navy);
+  color: #fff;
+  padding: 8px 12px;
+  text-align: left;
+  font-weight: 600;
+}
+
+td {
+  padding: 6px 12px;
+  border-bottom: 1px solid var(--silver);
+}
+
+tr:nth-child(even) td {
+  background: var(--bg-offwhite);
+}
+
+/* Blockquotes — callout style */
+blockquote {
+  border-left: 4px solid var(--fabric-teal);
+  background: rgba(0, 133, 117, 0.06);
+  padding: 12px 20px;
+  margin: 0.5em 0;
+  border-radius: 0 4px 4px 0;
+  font-style: normal;
+  color: var(--forest-teal);
+}
+
+/* Strong emphasis in teal */
+strong {
+  color: var(--fabric-teal);
+}
+
+/* Lists */
+ul, ol {
+  line-height: 1.6;
+}
+
+li {
+  margin-bottom: 0.3em;
+}
+
+/* Pagination */
+section.lead footer,
+section.divider footer {
+  display: none;
+}
+
+/* Utility: small text */
+section.small {
+  font-size: 0.85em;
+}
+
+/* Utility: two-column layout via Marp columns */
+section.cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto 1fr;
+  gap: 0 40px;
+}
+
+section.cols h1 {
+  grid-column: 1 / -1;
+}

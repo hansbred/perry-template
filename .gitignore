@@ -1,0 +1,45 @@
+# Environment secrets
+.env
+.env.local
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# IDE (keep .vscode tracked for MCP config)
+*.code-workspace
+
+# Outbox — transient shareable artifacts, not persisted in git
+outbox/*
+!outbox/README.md
+
+# Obsidian — keep config, ignore runtime state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/*/data.json
+.obsidian/.obsidian-git/
+
+# Presentations — binary files, keep local only
+reference/projects/**/*.pptx
+
+# Excalidraw — keep .excalidraw JSON, ignore render artifacts
+.github/skills/excalidraw/references/.venv/
+.github/skills/excalidraw/references/uv.lock
+*.png
+
+# Perry — local usage log
+state/perry-log.jsonl
+
+# Claude worktrees
+.claude/

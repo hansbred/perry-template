@@ -1,0 +1,132 @@
+/* @theme developer */
+/* Example theme — customize or replace with your own */
+
+/*
+ * Power BI Developer Tools palette
+ * Primary: #225B61 (Dark Teal)
+ * Secondary: #0078D3 (Microsoft Blue)
+ * Bright: #49C5B1 (Bright Teal)
+ * Light: #B9DCD2 (Light Teal)
+ */
+
+@import 'default';
+
+:root {
+  --dev-teal: #225B61;
+  --ms-blue: #0078D3;
+  --bright-teal: #49C5B1;
+  --light-teal: #B9DCD2;
+  --code-teal: #44859C;
+  --git-blue: #00B0F0;
+  --git-teal: #117865;
+  --bg-offwhite: #F9F9F9;
+  --silver: #E6E6E6;
+}
+
+section {
+  font-family: 'Segoe UI', 'Segoe Sans Display', system-ui, sans-serif;
+  background-color: var(--bg-offwhite);
+  color: #333;
+  padding: 40px 60px;
+}
+
+section.lead {
+  background: linear-gradient(135deg, #1a3a3e 0%, var(--dev-teal) 100%);
+  color: #fff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+section.lead h1 {
+  color: var(--bright-teal);
+  font-size: 2.4em;
+  font-weight: 600;
+}
+
+section.lead h2 {
+  color: #ccc;
+  font-size: 1.1em;
+  font-weight: 300;
+}
+
+section.divider {
+  background: var(--dev-teal);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+section.divider h1 {
+  color: var(--bright-teal);
+  font-size: 2.2em;
+  border: none;
+}
+
+section.invert {
+  background: #1a3a3e;
+  color: #e0e0e0;
+}
+
+section.invert h1, section.invert h2, section.invert h3 {
+  color: var(--bright-teal);
+}
+
+h1 {
+  color: var(--dev-teal);
+  font-weight: 600;
+  font-size: 1.8em;
+  border-bottom: 3px solid var(--dev-teal);
+  padding-bottom: 0.15em;
+}
+
+h2 { color: var(--dev-teal); font-weight: 600; font-size: 1.3em; }
+h3 { color: var(--code-teal); font-weight: 600; font-size: 1.1em; }
+
+section:not(.lead):not(.divider)::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--dev-teal), var(--bright-teal));
+}
+
+a { color: var(--ms-blue); text-decoration: none; }
+
+pre {
+  background: #f5f5f5;
+  border-left: 4px solid var(--code-teal);
+  border-radius: 4px;
+  font-size: 0.75em;
+}
+
+code {
+  font-family: 'Consolas', 'Cascadia Code', monospace;
+  background: #eef5f3;
+  padding: 0.1em 0.3em;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+
+pre code { background: transparent; padding: 0; }
+
+table { border-collapse: collapse; font-size: 0.85em; width: 100%; }
+th { background: var(--dev-teal); color: #fff; padding: 8px 12px; text-align: left; }
+td { padding: 6px 12px; border-bottom: 1px solid var(--silver); }
+tr:nth-child(even) td { background: #f5f9f8; }
+
+blockquote {
+  border-left: 4px solid var(--bright-teal);
+  background: rgba(73, 197, 177, 0.08);
+  padding: 12px 20px;
+  margin: 0.5em 0;
+  border-radius: 0 4px 4px 0;
+  color: var(--dev-teal);
+}
+
+strong { color: var(--dev-teal); }
+ul, ol { line-height: 1.6; }
+li { margin-bottom: 0.3em; }
